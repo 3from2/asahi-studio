@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asahi-studio.3from2.com/sitemap.xml
